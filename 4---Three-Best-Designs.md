@@ -10,7 +10,7 @@ From the above design, we liked the following:
 ![Annie concept 2](http://web.engr.oregonstate.edu/~olesona/cs361/annie/IMG_20170210_142947.jpg)
 From the above design, we liked the following:
 * Buttons in the middle gave user clear indications of available options
-* Alternate way to place ships (here: drag and drop)
+* Alternate way to fire (here: click on board)
 
 ***
 
